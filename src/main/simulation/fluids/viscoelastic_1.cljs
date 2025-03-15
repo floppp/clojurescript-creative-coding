@@ -1,6 +1,5 @@
-;; First Step of
 ;; https://github.com/kotsoft/particle_based_viscoelastic_fluid?tab=readme-ov-file
-(ns fluids.viscoelastic-1
+(ns simulation.fluids.viscoelastic-1
   #_(:require [p5]))
 
 (def canvas (.getElementById js/document "whiteboard"))

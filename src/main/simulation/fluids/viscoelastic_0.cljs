@@ -1,6 +1,6 @@
 ;; First Step of
 ;; https://github.com/kotsoft/particle_based_viscoelastic_fluid?tab=readme-ov-file
-(ns fluids.viscoelastic-0
+(ns simulation.fluids.viscoelastic-0
   #_(:require [p5]))
 
 
