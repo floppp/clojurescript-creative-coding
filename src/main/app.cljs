@@ -25,11 +25,11 @@
             ;; [generative-design.crazy-circles :as ch]
             ;; [generative-design.random-traces :as ch]
             ;; [generative-design.spring :as ch]
-            ;; [generative-design.graph-springs :as ch]
+            [generative-design.graph-springs :as ch]
             ;; [simulation.fluids.viscoelastic-0 :as ch]
             ;; [simulation.fluids.viscoelastic-1 :as ch]
             ;; [simulation.fluids.viscoelastic-2 :as ch]
-            [simulation.rigid-body.simple :as ch]
+            ;; [simulation.rigid-body.simple :as ch]
             ))
 
 ;; -------------------------------------------
@@ -46,12 +46,12 @@
    ;; Definimos qué funciones se llamarán por p5.js
    (doto js/window
      ;; (g/set "preload" ch/preload)
-     ;; (g/set "setup" ch/setup)
-     ;; (g/set "draw" ch/draw)
+     (g/set "setup" ch/setup)
+     (g/set "draw" ch/draw)
      ;; (g/set "mouseClicked" ch/mouse-clicked)
      ;; (g/set "mouseDragged" ch/mouse-dragged)
-     ;; (g/set "mouseReleased" ch/mouse-released)
-     ;; (g/set "mousePressed" ch/mouse-pressed)
+     (g/set "mouseReleased" ch/mouse-released)
+     (g/set "mousePressed" ch/mouse-pressed)
      )
    (ch/setup)
    (ch/draw)

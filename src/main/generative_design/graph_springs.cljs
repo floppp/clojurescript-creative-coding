@@ -133,10 +133,10 @@
   (.mult (.-v node) (- 1 (.-damping node))))
 
 (defn setup []
-  (let [canvas (js/createCanvas js/windowWidth js/windowHeight)]
-    (.parent canvas "p5jsparent")
-    (js/noStroke)
-    (init-nodes-and-springs!)))
+  (let [canvas (js/createCanvas 600 400)] ;; js/windowWidth js/windowHeight
+       (.parent canvas "p5jsparent")
+       (js/noStroke)
+       (init-nodes-and-springs!)))
 
 (defn draw
   []
